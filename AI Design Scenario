@@ -1,0 +1,45 @@
+In class activity - Think Like an AI Designer
+● For the problem identified in previous assignment , Please complete the
+following
+1. What are the features?
+1. Year
+2. Homicide location
+3. Age
+4. Gender
+5. Race
+Identify the information that the model could use as inputs.
+2. What is the label?
+Was an arrest made: Yes/No
+What outcome should the model learn to predict?
+3. What would training data contain?
+The training data would contain known homicide cases. This would be the location of
+the cases, the time of them, the year, who was involved, etc. It would also include how
+all of the homicide cases ended with what was decided after them.
+4. Why should testing data be kept separate?
+Testing data should be kept separate because these are past events. New events will
+take place and they are not going to be identical to the testing data. It can be similar, but
+not 100% the same. The AI model needs to see new cases and learn new patterns.
+5. What could be a false positive?
+A false positive could be where the model predicts an arrest was made, but in reality
+there was no arrest made.
+6. What could be a false negative?
+A false negative could be where the model predicts no arrest was made, but in reality
+there was an arrest made.
+7. Would precision or recall be more important?
+Recall would be more important. The model would find the amount of cases instead of
+finding how often it’s correct. Having a false negative will make people not notice a case
+with an arrest. The model should only be used to help, not actually determine cases on
+its own.
+Explain your reasoning.
+8. What types of poor-quality data could affect this model?
+Poor-quality data could be something as simple as missing information. It could be
+details about a victim or a suspect. It could also be inconsistent or misinformation.
+Biased data would also be poor-quality data.
+9. What could cause this model to overfit?
+If a model spends too much time on one specific case. Or if a model doesn’t spend
+enough time on a specific case. It needs to have the right amount of data, too much and
+too little won’t work.
+10. What would make you trust—or not trust—the model's predictions?
+I would trust the model’s predictions if it uses real world data and recognises patterns. I
+would not trust it if there are a bunch of missing spots/information when it is being used.
+If there is too much bias to one side, then it would not be trustworthy in my opinion.
