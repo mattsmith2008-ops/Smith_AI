@@ -1,0 +1,233 @@
+Criminal Justice: Homicides
+https://www.kaggle.com/datasets/joebeachcapital/homicides
+Chapter 2 Assignment
+Problem → AI Solution Worksheet
+Total: 50 Points
+Purpose
+The purpose of this assignment is to help you connect a real-world business problem
+with an appropriate AI or machine learning solution.
+You do not need to write Python code.
+You do not need to build a machine learning model.
+Your job is to think like a business professional who is deciding:
+"Can AI help solve this problem, and if so, how?"
+Part 1 — Understand the Business Problem — 10 Points
+Choose one business problem from the following or from your domain:
+● Fraud detection
+● Customer churn
+● Credit scoring
+● Demand forecasting
+● Product recommendation
+● Employee turnover
+● Sales forecasting
+● Customer segmentation
+● Inventory management
+● Marketing campaign targeting
+Answer:
+1. What is the business problem?
+Write 4-6 sentences.
+The business problem is that law enforcement agencies need to find a better way of
+understanding why multiple homicide cases remain unsolved and the remaining datashows arrests. Investigators do not have a lot of time and have limited resources, which
+makes their jobs difficult in finding the missing factors in homicide cases. While
+historical data can help predict a homicide case, it can not always do it with 100%
+efficiency and effectively. If investigators had additional resources that could help them
+predict the next homicide or help prevent them, then they can help stop them or predict
+the next one.
+2. Why is this problem important to the organization?
+Write 4-6 sentences.
+This problem is important because of the lack of resources agencies have. They have a
+finite amount and they do not have unlimited time or people to work around the clock
+and be 100% certain about their findings and data. Having an AI system to help
+agencies count and recognise crime patterns, especially homicide cases, is much
+easier and can do it quicker than humans. And if AI can predict these situations at a
+faster rate, then it can help agencies stop future incidents, such as homicides.
+3. Who is affected by this problem?
+Examples:
+● Customers
+● Employees
+● Managers
+● Sales teams
+● Finance department
+● Marketing department
+People who are affected by this problem would be the people working in the law
+enforcement industry. This would be police officers, detectives, investigators, victims
+and the victims’ family or close friends, and even the community as a whole. Everyone
+who has finite resources to help discover and stop homicide cases will be affected. AI
+would help these groups of people so they would not be affected or affected as much to
+a certain extent.
+Part 2 — Identify the Data — 10 Points
+Think about what information an AI system would need.
+Complete:
+Question Your AnswerWhat data would you need? The data I would need would be from
+past homicide cases. Ones from the
+2020’s, 2010’s, 2000’s, and possibly
+even from the 1990’s and 1980’s. I
+would also need the victims names, the
+time of the incident, and when an arrest
+was made
+Where could the data come from? The data that would be needed can
+come from police departments, FBI
+records, or websites with a bunch of
+data like Kraggle.
+How much historical data might be
+useful?
+A couple decades worth of historical
+data would be useful. It would help
+learn a pattern and the AI would
+recognise it.
+What would be the most important
+variables?
+The important variables would be when
+an arrest was made. Everything else
+would follow as other variables such as
+where the arrest was made, the victim’s
+age, gender, and race, etc.
+What could be missing or inaccurate? Information on some websites may not
+always be correct or 100% accurate.
+This can throw off some data if it isn’t a
+trusted source.
+Example
+For customer churn:
+Possible data:
+● Customer age
+● Length of relationship
+● Monthly bill
+● Number of complaints
+● Product usage
+● Contract type
+● Previous cancellations
+Part 3 — Identify Features and Target — 10 Points
+Suppose you are building a machine learning system.
+1. What information would you give the model?
+These are your features.
+List at least 5 features.
+1. City/town
+2. Time of arrest
+3. Location of crime
+4. Victim’s age
+5. Victim’s gender
+6. Victim’s race
+7. Relations to the suspect and/or victim
+Example:
+1. Customer age
+2. Monthly spending
+3. Number of complaints
+4. Contract length
+5. Product usage
+6. What would you want the model to determine?
+This is the target/output.
+Arrest made/No arrest made
+Example:
+Customer will churn: Yes/No
+Part 4 — Select the AI/ML Approach — 10 Points
+Answer the following.
+1. Would you use supervised or unsupervised learning?
+Choose:
+☐ Supervised Learning
+☐ Unsupervised Learning
+☐ Not sure
+2. Explain your choice.
+Write 4-6 sentences.
+I would choose supervised learning. I chose this because since there is already data out
+on the internet, it can take that data and use it and predict the next homicide. Having it
+know when arrests were made can help predict others around when they would happen.
+And since it has all historical data of homicides and crime, it can learn old patterns and
+predict new patterns as well.
+3. Would the problem involve classification or prediction?
+Choose:
+☐ Classification
+☐ Prediction
+☐ Both
+☐ Neither
+4. Explain your choice.
+Write 4-6 sentences.
+I would choose classification because there would be two major categories with
+crimes/incidents. The categories would be either “arrest made” or “no arrest made.” If
+the AI detects if no arrest was made, then it wouldn’t count as a homicide case because
+no one was killed, most likely. If the AI detects if there was an arrest made, then it can
+pull all kinds of data to try to figure out what happened, where did it happen, and much
+more to help solve and predict next cases.
+Part 5 — Data Quality and Business Impact — 10 Points
+1. Identify three possible data-quality problems.
+1. Incomplete data: It may not represent every homicide case possible, so there
+would be gaps in data
+2. Incorrect data: Not all cities, towns, municipalities, or even states will have the
+same data for certain cases, which could lead to a problem for an AI solving
+and/or predicting homicides.
+3. Biased data: If data is biased, then the AI will only show one side and not the
+other. It would be unfair for the end user using the AI.
+Examples:
+● Missing information
+● Incorrect values
+● Duplicate records
+● Outdated information
+● Inconsistent formats
+● Biased data
+1. What could happen if the data is poor?
+Write 4-6 sentences.
+If the data is poor, then the AI model will not run as intended. It needs correct
+information to run correctly and smoothly. Taking data from decades ago has to be
+correct and can not be improper, or else it will not work. If data is biased, then the AI
+model will only tell one side of the story, and not the other.
+Consider:
+Poor data → Poor model → Poor business decision
+Part 6 — Complete AI Solution Summary
+Complete this final section:
+Business Problem
+Law enforcement agencies need to find a better way at solving and predicting homicide
+cases so they can prevent more of them.
+Data Needed
+1. Victim’s age
+2. Victim’s gender
+3. Victim’s race
+4. City/town
+5. Year
+6. Time of arrest
+7. Any relations to the suspect/victim
+AI/ML Approach
+An AI model that can recognise homicide cases in the past and relate them to ones in
+the present and to predict future cases.
+Type of Learning
+Supervised learning: Having the ability to already search and scan the internet to help
+find possible ways to stop homicides since it knows how past homicide outcomes went.
+Model Output
+Arrest made/No arrest made
+Business Benefit
+The AI model can potentially help law enforcement agencies with information about past
+cases and make it relevant to a current case.
+Potential Risk
+A risk could be that the AI model may not know whether the information it is gathering is
+incomplete, or if it is biased in any way. Having correct and finished data is critical
+because of people’s lives at risk, especially to prevent future cases.
+Assignment Example
+Here is an example
+Business Problem
+A telecommunications company wants to identify customers who are likely to cancel
+their subscriptions.
+Data Needed
+The company could use:
+● Customer tenure
+● Monthly bill
+● Number of complaints
+● Internet usage
+● Contract type
+● Number of support calls
+Learning Type
+Supervised learning
+Why?
+Because the company has historical data showing which customers previously
+cancelled.
+Classification or Prediction?
+Classification
+The model could classify customers as:
+Likely to Churn / Not Likely to Churn
+Data Quality Problems
+The company might have:
+● Missing customer information
+● Incorrect billing information
+● Duplicate customer records
+Business Benefit
+The company could identify high-risk customers and offer them discounts or improved
+services before they leave.
+Potential Risk
+The model could incorrectly identify customers as high-risk, resulting in unnecessary
+discounts or marketing expenses.
