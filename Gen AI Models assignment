@@ -1,0 +1,137 @@
+!pip -q install transformers sentencepiece
+
+from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
+
+# Load the model and tokenizer directly for seq2seq task
+model_name = "google/flan-t5-small"
+tokenizer = AutoTokenizer.from_pretrained(model_name)
+model = AutoModelForSeq2SeqLM.from_pretrained(model_name)
+
+print("Model and tokenizer loaded successfully!")
+
+# A sample business report
+report = """
+Olive Garden earned $150,000 in November.
+In December, sales increased to $195,000.
+Customer sales increased by 30%.
+But, online delviery order complaitns increased as well.
+Olive Garnder is working to improve that.
+"""
+
+# Tell the model what to do
+prompt = "Summarize this business report in 5 bullet points: " + report
+
+# Tokenize inputs
+inputs = tokenizer(prompt, return_tensors="pt")
+
+# Generate the summary
+outputs = model.generate(
+    **inputs,
+    max_new_tokens=100,
+    do_sample=False
+)
+
+# Decode and print the result
+result = tokenizer.decode(outputs[0], skip_special_tokens=True)
+print(result)
+
+It doesn't use the key information. It only describes a little bit of the report.
+
+from transformers import pipeline
+
+# Load a pretrained text-generation model
+generator = pipeline(
+    "text-generation",
+    model="openai-community/gpt2"
+)
+
+print("GPT-2 loaded successfully!")
+
+# Start with a product description prompt
+prompt = "Ollie the Breadstick and Olive Garden"
+
+# Ask GPT-2 to continue the text
+result = generator(
+    prompt,
+    max_new_tokens=60,
+    do_sample=True,
+    temperature=0.8,
+    top_k=50,
+    num_return_sequences=1,
+    pad_token_id=generator.tokenizer.eos_token_id
+)
+
+print(result[0]["generated_text"])
+
+prompt = "Artifical Intelligence promoting Olive Garden"
+
+result = generator(
+    prompt,
+    max_new_tokens=60,
+    do_sample=True,
+    temperature=0.8,
+    pad_token_id=generator.tokenizer.eos_token_id
+)
+
+print(result[0]["generated_text"])
+
+The first output was more useful because there was more to use and gave a better response.
+
+!pip -q install diffusers transformers accelerate safetensors
+
+import torch
+from diffusers import StableDiffusionPipeline
+from IPython.display import display
+
+# Use a GPU if available
+device = "cuda" if torch.cuda.is_available() else "cpu"
+print("Running on:", device)
+
+# Load a pretrained text-to-image model
+model_id = "stable-diffusion-v1-5/stable-diffusion-v1-5"
+
+image_generator = StableDiffusionPipeline.from_pretrained(
+    model_id,
+    torch_dtype=torch.float16 if device == "cuda" else torch.float32
+)
+
+image_generator = image_generator.to(device)
+
+print("Image-generation model loaded!")
+
+prompt = """
+An Olive Garden in the style of Van Gogh.
+"""
+
+# Generate the image
+result = image_generator(
+    prompt=prompt,
+    num_inference_steps=125,
+    guidance_scale=7.5
+)
+
+# Display the generated image
+generated_image = result.images[0]
+display(generated_image)
+
+prompt = """
+An Olive Garden in a wild west theme.
+"""
+
+result = image_generator(
+    prompt=prompt,
+    num_inference_steps=125,
+    guidance_scale=7.5
+)
+
+display(result.images[0])
+
+The second image looks nicer even with the number of steps increased to 125. It looks more detailed. Both match their styles given.
+
+1. The model generated that was the most useful was stable diffusion to create images because it gives people a visual representation to what their experience would look like if they walked into an Olive Garden with these themes.
+2. I changed the promts to increase their steps and how they would look like.
+3. They can only create so much in the given number of steps you allow them to take.
+4. I would use stable diffusion in real likfe because it creates an image for customers that are willing to come out and try something different.
+
+Matthew Smith
+This was my assignemnt on the different AI models.
